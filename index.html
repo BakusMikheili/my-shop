@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- შრიფტი Google Fonts-იდან -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- სტილები და ანიმაციები -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/animation.css" />
+    <link rel="icon" href="../assets/icons/favicone.png" />
+    <title>მთავარი | BAKUS</title>
+  </head>
+  <body>
+    <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
+    <header class="head">
+      <div class="wrap">
+        <a href="index.html" class="logo">BA<b>KUS</b></a>
+
+        <!-- ბურგერ ღილაკი: ტელეფონზე მენიუს ხსნის (checkbox + :checked, JS-ის გარეშე) -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="მენიუს გახსნა" />
+        <label for="menu-toggle" class="burger">☰</label>
+
+        <nav class="nav">
+          <a href="index.html" class="hover-color">მთავარი</a>
+          <a href="catalog.html" class="hover-color">კატალოგი</a>
+          <a href="gear.html" class="hover-color">ეკიპირება</a>
+          <a href="profile.html" class="hover-color">პროფილი</a>
+          <a href="cart.html" class="cart-link hover-grow">
+            <img src="../assets/icons/cart.png" alt="კალათა" />
+          </a>
+        </nav>
+      </div>
+
+      <form class="search" action="catalog.html" method="get">
+        <input
+          type="search"
+          name="q"
+          placeholder="ძიება..."
+          aria-label="ძიება"
+        />
+        <button type="submit" aria-label="ძიება">
+          <img src="../assets/icons/search.png" alt="" />
+        </button>
+      </form>
+    </header>
+
+    <!-- გვერდის მთავარი შინაარსი -->
+    <main>
+      <!-- მთავარი ბანერი -->
+      <section class="intro">
+        <div class="wrap slide-up">
+          <h1>მოტოციკლები და ეკიპირება <span>ერთ სივრცეში</span></h1>
+          <p>
+            BAKUS — აირჩიე შენი მოტოციკლი სპორტიდან ჩოპერამდე და დაასრულე
+            ეკიპირებით. ახალი მოდელები, გარანტია და კონსულტაცია თბილისში.
+          </p>
+          <a href="catalog.html" class="btn hover-bright">კატალოგის ნახვა</a>
+        </div>
+      </section>
+
+      <!-- კატეგორიები -->
+      <section class="block">
+        <div class="wrap">
+          <h2 class="block-title">კატეგორიები</h2>
+          <div class="grid">
+            <a href="catalog.html" class="title hover-lift">
+              <h3>სპორტი</h3>
+              <p>ყველა მოდელი →</p>
+            </a>
+            <a href="catalog.html" class="title hover-lift">
+              <h3>სკუტერი</h3>
+              <p>ყველა მოდელი →</p>
+            </a>
+            <a href="catalog.html" class="title hover-lift">
+              <h3>სტრიტი</h3>
+              <p>ყველა მოდელი →</p>
+            </a>
+            <a href="catalog.html" class="title hover-lift">
+              <h3>ჩოპერი</h3>
+              <p>ყველა მოდელი →</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- აქციაზე მყოფი მოტოციკლები -->
+      <section class="block">
+        <div class="wrap">
+          <h2 class="block-title">აქციაზე</h2>
+          <div class="cards">
+            <article class="card hover-lift fade-in">
+              <span class="badge">-10%</span>
+              <img src="../assets/images/bmw-s-1000-rr.jpg" alt="BMW S 1000 RR" />
+              <div class="card-body">
+                <h3>BMW S 1000 RR</h3>
+                <p class="price"><s>65 000 ₾</s> <b>58 500 ₾</b></p>
+                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+              </div>
+            </article>
+            <article class="card hover-lift fade-in">
+              <span class="badge">-8%</span>
+              <img src="../assets/images/bmw-r-1300-rs.jpg" alt="BMW R 1300 RS" />
+              <div class="card-body">
+                <h3>BMW R 1300 RS</h3>
+                <p class="price"><s>70 000 ₾</s> <b>64 400 ₾</b></p>
+                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+              </div>
+            </article>
+            <article class="card hover-lift fade-in">
+              <span class="badge">-12%</span>
+              <img src="../assets/images/bmw-s-1000-xr.jpg" alt="BMW S 1000 XR" />
+              <div class="card-body">
+                <h3>BMW S 1000 XR</h3>
+                <p class="price"><s>68 000 ₾</s> <b>59 840 ₾</b></p>
+                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- რუკა -->
+      <section class="block map">
+        <div class="wrap">
+          <h2 class="block-title">სად ვართ</h2>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2977.8848805657185!2d44.74052009999998!3d41.72300289999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x404473f1e984eb5b%3A0xc9bc4f7477b26c2e!2sIT%20Academy%20STEP%20Georgia!5e0!3m2!1sru!2sge!4v1795972414169!5m2!1sru!2sge"
+            title="რუკა"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+      </section>
+    </main>
+
+    <!-- ქვედა ნაწილი: ინფორმაცია, კონტაქტი, სოციალური ქსელები -->
+    <footer class="info">
+      <div class="wrap info-cols">
+        <div>
+          <h4>BAKUS</h4>
+          <p>
+            მოტოციკლები და ეკიპირება ერთ სივრცეში. ახალი მოდელები, გარანტია და
+            კონსულტაცია თბილისში.
+          </p>
+        </div>
+
+        <div>
+          <h4>ნავიგაცია</h4>
+          <ul>
+            <li><a href="index.html" class="hover-color">მთავარი</a></li>
+            <li><a href="catalog.html" class="hover-color">კატალოგი</a></li>
+            <li><a href="gear.html" class="hover-color">ეკიპირება</a></li>
+            <li><a href="cart.html" class="hover-color">კალათა</a></li>
+            <li><a href="profile.html" class="hover-color">პროფილი</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>კონტაქტი</h4>
+          <address>
+            <a href="tel:+995595644616" class="hover-color">ტელ: +995 595 64 46 16</a>
+            <a href="mailto:bakus@mail.com" class="hover-color">ელ.ფოსტა: bakus@mail.com</a>
+            <span>მისამართი: თბილისი, საქართველო</span>
+            <span>სამუშაო საათები: ორშ–შაბ, 10:00–19:00</span>
+          </address>
+        </div>
+
+        <div>
+          <h4>სოციალური ქსელები</h4>
+          <div class="socials">
+            <a href="https://www.facebook.com" class="hover-grow" aria-label="Facebook">
+              <img src="../assets/icons/facebook.png" alt="Facebook" />
+            </a>
+            <a href="https://www.instagram.com" class="hover-grow" aria-label="Instagram">
+              <img src="../assets/icons/instagram.png" alt="Instagram" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© 2026 BAKUS. ყველა უფლება დაცულია.</p>
+    </footer>
+  </body>
+</html>

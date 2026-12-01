@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- შრიფტი Google Fonts-იდან -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- სტილები და ანიმაციები -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/animation.css" />
+    <link rel="icon" href="../assets/icons/favicone.png" />
+    <title>პროფილი | BAKUS</title>
+  </head>
+  <body>
+    <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
+    <header class="head">
+      <div class="wrap">
+        <a href="index.html" class="logo">BA<b>KUS</b></a>
+
+        <!-- ბურგერ ღილაკი: ტელეფონზე მენიუს ხსნის (checkbox + :checked, JS-ის გარეშე) -->
+        <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="მენიუს გახსნა" />
+        <label for="menu-toggle" class="burger">☰</label>
+
+        <nav class="nav">
+          <a href="index.html" class="hover-color">მთავარი</a>
+          <a href="catalog.html" class="hover-color">კატალოგი</a>
+          <a href="gear.html" class="hover-color">ეკიპირება</a>
+          <a href="profile.html" class="hover-color">პროფილი</a>
+          <a href="cart.html" class="cart-link hover-grow">
+            <img src="../assets/icons/cart.png" alt="კალათა" />
+          </a>
+        </nav>
+      </div>
+
+      <form class="search" action="catalog.html" method="get">
+        <input
+          type="search"
+          name="q"
+          placeholder="ძიება..."
+          aria-label="ძიება"
+        />
+        <button type="submit" aria-label="ძიება">
+          <img src="../assets/icons/search.png" alt="" />
+        </button>
+      </form>
+    </header>
+
+    <!-- გვერდის მთავარი შინაარსი -->
+    <main>
+      <!-- გვერდის სათაური -->
+      <section class="block">
+        <div class="wrap">
+          <h1 class="page-title">პროფილი</h1>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap">
+          <div class="card profile">
+            <div class="card-body">
+              <p>სახელი: —</p>
+              <p>ელ.ფოსტა: —</p>
+              <p class="form-note">
+                <a href="login.html">შესვლა</a> /
+                <a href="register.html">რეგისტრაცია</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ქვედა ნაწილი: ინფორმაცია, კონტაქტი, სოციალური ქსელები -->
+    <footer class="info">
+      <div class="wrap info-cols">
+        <div>
+          <h4>BAKUS</h4>
+          <p>
+            მოტოციკლები და ეკიპირება ერთ სივრცეში. ახალი მოდელები, გარანტია და
+            კონსულტაცია თბილისში.
+          </p>
+        </div>
+
+        <div>
+          <h4>ნავიგაცია</h4>
+          <ul>
+            <li><a href="index.html" class="hover-color">მთავარი</a></li>
+            <li><a href="catalog.html" class="hover-color">კატალოგი</a></li>
+            <li><a href="gear.html" class="hover-color">ეკიპირება</a></li>
+            <li><a href="cart.html" class="hover-color">კალათა</a></li>
+            <li><a href="profile.html" class="hover-color">პროფილი</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>კონტაქტი</h4>
+          <address>
+            <a href="tel:+995595644616" class="hover-color">ტელ: +995 595 64 46 16</a>
+            <a href="mailto:bakus@mail.com" class="hover-color">ელ.ფოსტა: bakus@mail.com</a>
+            <span>მისამართი: თბილისი, საქართველო</span>
+            <span>სამუშაო საათები: ორშ–შაბ, 10:00–19:00</span>
+          </address>
+        </div>
+
+        <div>
+          <h4>სოციალური ქსელები</h4>
+          <div class="socials">
+            <a href="https://www.facebook.com" class="hover-grow" aria-label="Facebook">
+              <img src="../assets/icons/facebook.png" alt="Facebook" />
+            </a>
+            <a href="https://www.instagram.com" class="hover-grow" aria-label="Instagram">
+              <img src="../assets/icons/instagram.png" alt="Instagram" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© 2026 BAKUS. ყველა უფლება დაცულია.</p>
+    </footer>
+  </body>
+</html>

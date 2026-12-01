@@ -1,0 +1,65 @@
+/* ნელა ჩნდება */
+.fade-in {
+  animation: fade-in 0.8s ease both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ქვემოდან ზემოთ ამოდის და ჩნდება */
+.slide-up {
+  animation: slide-up 0.8s ease both;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- ანიმაცია კურსორის მიტანისას (hover) ---------- */
+
+/* ელემენტი ოდნავ ზემოთ ადის */
+.hover-lift {
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+}
+
+/* ელემენტი უფრო ნათელი ხდება */
+.hover-bright {
+  transition: filter 0.2s;
+}
+
+.hover-bright:hover {
+  filter: brightness(1.15);
+}
+
+/* ტექსტის ფერი ნელა იცვლება */
+.hover-color {
+  transition: color 0.2s;
+}
+
+/* ელემენტი ოდნავ იზრდება (მაგალითად, ხატულებისთვის) */
+.hover-grow {
+  transition: transform 0.2s;
+}
+
+.hover-grow:hover {
+  transform: scale(1.15);
+}
