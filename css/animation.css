@@ -63,3 +63,23 @@
 .hover-grow:hover {
   transform: scale(1.15);
 }
+
+/* თუ მომხმარებელს ანიმაციები გამორთული აქვს სისტემაში */
+@media (prefers-reduced-motion: reduce) {
+  .fade-in,
+  .slide-up {
+    animation: none;
+  }
+
+  .hover-lift,
+  .hover-bright,
+  .hover-color,
+  .hover-grow {
+    transition: none;
+  }
+
+  .hover-lift:hover,
+  .hover-grow:hover {
+    transform: none;
+  }
+}

@@ -29,6 +29,8 @@
     <meta property="og:image:alt" content="BAKUS — მოტოციკლები და ეკიპირება" />
   </head>
   <body>
+    <a href="#main" class="skip">შინაარსზე გადასვლა</a>
+
     <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
     <header class="head">
       <div class="wrap">
@@ -43,7 +45,7 @@
         />
         <label for="menu-toggle" class="burger">☰</label>
 
-        <nav class="nav">
+        <nav class="nav" aria-label="მთავარი მენიუ">
           <a href="index.html" class="hover-color">მთავარი</a>
           <a href="catalog.html" class="hover-color">კატალოგი</a>
           <a href="gear.html" class="hover-color">ეკიპირება</a>
@@ -55,11 +57,12 @@
       </div>
 
       <form class="search" action="catalog.html" method="get">
+        <label for="search-q" class="visually-hidden">ძიება</label>
         <input
           type="search"
+          id="search-q"
           name="q"
           placeholder="ძიება..."
-          aria-label="ძიება"
         />
         <button type="submit" aria-label="ძიება">
           <img src="./assets/icons/search.png" alt="" />
@@ -68,18 +71,18 @@
     </header>
 
     <!-- გვერდის მთავარი შინაარსი -->
-    <main>
+    <main id="main">
       <section class="block">
         <div class="wrap">
           <form class="form" action="profile.html" method="post">
             <h1 class="page-title">შესვლა</h1>
             <label>
               ელ.ფოსტა
-              <input type="email" name="email" required />
+              <input type="email" name="email" autocomplete="email" required />
             </label>
             <label>
               პაროლი
-              <input type="password" name="password" required />
+              <input type="password" name="password" autocomplete="current-password" required />
             </label>
             <button type="submit" class="btn hover-bright">შესვლა</button>
             <p class="form-note">
