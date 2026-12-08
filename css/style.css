@@ -1,9 +1,10 @@
 /* ქართული ასოებისთვის; Google Fonts-ის Noto Serif-ს ქართული ასოები არ აქვს */
 @font-face {
   font-family: "Noto Serif Georgian";
-  src: url("../assets/fonts/NotoSerifGeorgian-Variable.ttf") format("truetype");
-  font-weight: 100 900;
-  font-stretch: 62.5% 100%;
+  src:
+    url("./assets/fonts/NotoSerifGeorgian-Variable.woff") format("woff"),
+    url("./assets/fonts/NotoSerifGeorgian-Variable.ttf") format("truetype");
+  font-weight: 400 800;
   font-display: swap;
 }
 
@@ -21,6 +22,7 @@
   --line: #26262d;
   --text: #f2f2f2;
   --muted: #a0a0a8;
+  --field-border: #767680; /* ველის საზღვარი ფონთან 3:1-ზე მეტი კონტრასტით */
   --accent: #d62839; /* ღილაკების ფონი (თეთრ ტექსტთან კონტრასტი 4.5+) */
   --accent-text: #ff6b76; /* წითელი ტექსტი მუქ ფონზე */
   --radius: 12px;
@@ -42,6 +44,7 @@ a {
 img {
   display: block;
   max-width: 100%;
+  height: auto; /* width/height ატრიბუტები ადგილს ინახავს, პროპორცია კი არ ირღვევა */
 }
 
 /* ცენტრში მოთავსებული კონტეინერი */
@@ -126,7 +129,7 @@ img {
 .search input {
   flex: 1;
   padding: 10px 14px;
-  border: 1px solid #2c2c34;
+  border: 1px solid var(--field-border);
   border-radius: 8px;
   background: var(--bg);
   color: var(--text);
@@ -321,7 +324,7 @@ img {
 .filter select,
 .filter input {
   padding: 10px 14px;
-  border: 1px solid #2c2c34;
+  border: 1px solid var(--field-border);
   border-radius: 8px;
   background: var(--bg);
   color: var(--text);
@@ -379,7 +382,7 @@ img {
 
 .form input {
   padding: 10px 14px;
-  border: 1px solid #2c2c34;
+  border: 1px solid var(--field-border);
   border-radius: 8px;
   background: var(--bg);
   color: var(--text);
@@ -527,4 +530,49 @@ select:focus-visible,
   .intro {
     padding: 40px 0;
   }
+}
+
+/* ---------- ხელმისაწვდომობა (a11y) ---------- */
+/* ეკრანის კითხვის პროგრამისთვის ჩანს, თვალისთვის დამალულია */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* „შინაარსზე გადასვლა“ — ჩანს მხოლოდ Tab-ის დაჭერისას */
+.skip {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.skip:focus-visible {
+  top: 8px;
+}
+
+/* placeholder-ის ტექსტი მუქ ფონზე საკმარისად კონტრასტულია */
+::placeholder {
+  color: #9a9aa3;
+  opacity: 1;
+}
+
+/* ფოკუსი ყველა ინტერაქტიულ ელემენტზე */
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 3px;
 }

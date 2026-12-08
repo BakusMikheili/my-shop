@@ -3,11 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ლოკალური ქართული შრიფტი ადრევე იტვირთება -->
+    <link
+      rel="preload"
+      href="./assets/fonts/NotoSerifGeorgian-Variable.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
     <!-- შრიფტი Google Fonts-იდან -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700;800&display=swap"
       rel="stylesheet"
     />
     <!-- სტილები და ანიმაციები -->
@@ -15,8 +23,22 @@
     <link rel="stylesheet" href="./css/animation.css" />
     <link rel="icon" href="./assets/icons/favicone.png" />
     <title>კატალოგი | BAKUS</title>
+    <!-- SEO და Open Graph -->
+    <meta name="description" content="BAKUS-ის მოტოციკლების კატალოგი: BMW, Harley-Davidson, Honda და Yamaha — სპორტი, სკუტერი, სტრიტი და ჩოპერი ფასებითა და აქციებით." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ka_GE" />
+    <meta property="og:site_name" content="BAKUS" />
+    <meta property="og:title" content="კატალოგი | BAKUS" />
+    <meta property="og:description" content="BAKUS-ის მოტოციკლების კატალოგი: BMW, Harley-Davidson, Honda და Yamaha — სპორტი, სკუტერი, სტრიტი და ჩოპერი ფასებითა და აქციებით." />
+    <meta property="og:url" content="https://bakusmikheili.github.io/my-shop/catalog.html" />
+    <meta property="og:image" content="https://bakusmikheili.github.io/my-shop/assets/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BAKUS — მოტოციკლები და ეკიპირება" />
   </head>
   <body>
+    <a href="#main" class="skip">შინაარსზე გადასვლა</a>
+
     <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
     <header class="head">
       <div class="wrap">
@@ -31,32 +53,33 @@
         />
         <label for="menu-toggle" class="burger">☰</label>
 
-        <nav class="nav">
+        <nav class="nav" aria-label="მთავარი მენიუ">
           <a href="index.html" class="hover-color">მთავარი</a>
           <a href="catalog.html" class="hover-color">კატალოგი</a>
           <a href="gear.html" class="hover-color">ეკიპირება</a>
           <a href="profile.html" class="hover-color">პროფილი</a>
           <a href="cart.html" class="cart-link hover-grow">
-            <img src="./assets/icons/cart.png" alt="კალათა" />
+            <img src="./assets/icons/cart.webp" alt="კალათა" width="26" height="26" />
           </a>
         </nav>
       </div>
 
       <form class="search" action="catalog.html" method="get">
+        <label for="search-q" class="visually-hidden">ძიება</label>
         <input
           type="search"
+          id="search-q"
           name="q"
           placeholder="ძიება..."
-          aria-label="ძიება"
         />
         <button type="submit" aria-label="ძიება">
-          <img src="./assets/icons/search.png" alt="" />
+          <img src="./assets/icons/search.webp" alt="" width="22" height="22" />
         </button>
       </form>
     </header>
 
     <!-- გვერდის მთავარი შინაარსი -->
-    <main>
+    <main id="main">
       <!-- გვერდის სათაური -->
       <section class="block">
         <div class="wrap">
@@ -103,133 +126,150 @@
           <div class="cards">
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/bmw-s-1000-rr.jpg"
-                alt="BMW S 1000 RR"
-              />
+                src="./assets/images/bmw-s-1000-rr.webp"
+                srcset="./assets/images/bmw-s-1000-rr-480.webp 480w, ./assets/images/bmw-s-1000-rr.webp 690w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="BMW S 1000 RR" width="690" height="444" />
               <div class="card-body">
                 <h3>BMW S 1000 RR</h3>
                 <p class="price"><b>58 500 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="BMW S 1000 RR – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/bmw-r-1300-rs.jpg"
-                alt="BMW R 1300 RS"
-              />
+                src="./assets/images/bmw-r-1300-rs.webp"
+                srcset="./assets/images/bmw-r-1300-rs-480.webp 480w, ./assets/images/bmw-r-1300-rs.webp 679w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="BMW R 1300 RS" width="679" height="452" />
               <div class="card-body">
                 <h3>BMW R 1300 RS</h3>
                 <p class="price"><b>64 400 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="BMW R 1300 RS – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
-              <img src="./assets/images/bmw-m-1000-r.avif" alt="BMW M 1000 R" />
+              <img src="./assets/images/bmw-m-1000-r.webp"
+                srcset="./assets/images/bmw-m-1000-r-480.webp 480w, ./assets/images/bmw-m-1000-r.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px" alt="BMW M 1000 R" width="720" height="405" />
               <div class="card-body">
                 <h3>BMW M 1000 R</h3>
                 <p class="price"><b>62 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="BMW M 1000 R – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/bmw-s-1000-xr.jpg"
-                alt="BMW S 1000 XR"
-              />
+                src="./assets/images/bmw-s-1000-xr.webp"
+                srcset="./assets/images/bmw-s-1000-xr-480.webp 480w, ./assets/images/bmw-s-1000-xr.webp 543w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="BMW S 1000 XR" width="543" height="368" />
               <div class="card-body">
                 <h3>BMW S 1000 XR</h3>
                 <p class="price"><b>59 840 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="BMW S 1000 XR – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
-              <img src="./assets/images/yamaha-mt-07.jpg" alt="Yamaha MT-07" />
+              <img src="./assets/images/yamaha-mt-07.webp"
+                srcset="./assets/images/yamaha-mt-07-480.webp 480w, ./assets/images/yamaha-mt-07.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px" alt="Yamaha MT-07" width="720" height="584" loading="lazy" />
               <div class="card-body">
                 <h3>Yamaha MT-07</h3>
                 <p class="price"><b>18 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Yamaha MT-07 – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
-              <img src="./assets/images/yamaha-mt-03.jpg" alt="Yamaha MT-03" />
+              <img src="./assets/images/yamaha-mt-03.webp"
+                srcset="./assets/images/yamaha-mt-03-480.webp 480w, ./assets/images/yamaha-mt-03.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px" alt="Yamaha MT-03" width="720" height="584" loading="lazy" />
               <div class="card-body">
                 <h3>Yamaha MT-03</h3>
                 <p class="price"><b>14 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Yamaha MT-03 – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
-              <img src="./assets/images/yamaha-xmax.avif" alt="Yamaha XMAX" />
+              <img src="./assets/images/yamaha-xmax.webp"
+                srcset="./assets/images/yamaha-xmax-480.webp 480w, ./assets/images/yamaha-xmax.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px" alt="Yamaha XMAX" width="720" height="405" loading="lazy" />
               <div class="card-body">
                 <h3>Yamaha XMAX</h3>
                 <p class="price"><b>17 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Yamaha XMAX – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/honda-forza-350.jpg"
-                alt="Honda Forza 350"
-              />
+                src="./assets/images/honda-forza-350.webp"
+                srcset="./assets/images/honda-forza-350-480.webp 480w, ./assets/images/honda-forza-350.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="Honda Forza 350" width="720" height="540" loading="lazy" />
               <div class="card-body">
                 <h3>Honda Forza 350</h3>
                 <p class="price"><b>16 500 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Honda Forza 350 – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/honda-forza-750.jpg"
-                alt="Honda Forza 750"
-              />
+                src="./assets/images/honda-forza-750.webp"
+                srcset="./assets/images/honda-forza-750-480.webp 480w, ./assets/images/honda-forza-750.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="Honda Forza 750" width="720" height="509" loading="lazy" />
               <div class="card-body">
                 <h3>Honda Forza 750</h3>
                 <p class="price"><b>24 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Honda Forza 750 – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/honda-fury-chopper.avif"
-                alt="Honda Fury"
-              />
+                src="./assets/images/honda-fury-chopper.webp"
+                srcset="./assets/images/honda-fury-chopper-480.webp 480w, ./assets/images/honda-fury-chopper.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="Honda Fury" width="720" height="356" loading="lazy" />
               <div class="card-body">
                 <h3>Honda Fury</h3>
                 <p class="price"><b>21 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Honda Fury – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/harley-sportster.jpg"
-                alt="Harley-Davidson Sportster"
-              />
+                src="./assets/images/harley-sportster.webp"
+                srcset="./assets/images/harley-sportster-480.webp 480w, ./assets/images/harley-sportster.webp 678w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="Harley-Davidson Sportster" width="678" height="452" loading="lazy" />
               <div class="card-body">
                 <h3>Harley-Davidson Sportster</h3>
                 <p class="price"><b>38 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Harley-Davidson Sportster – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/harley-davidson-custom.jpg"
-                alt="Harley-Davidson Custom"
-              />
+                src="./assets/images/harley-davidson-custom.webp"
+                srcset="./assets/images/harley-davidson-custom-480.webp 480w, ./assets/images/harley-davidson-custom.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="Harley-Davidson Custom" width="720" height="480" loading="lazy" />
               <div class="card-body">
                 <h3>Harley-Davidson Custom</h3>
                 <p class="price"><b>45 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Harley-Davidson Custom – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <img
-                src="./assets/images/harley-davidson-revolution.jpeg"
-                alt="Harley-Davidson Revolution"
-              />
+                src="./assets/images/harley-davidson-revolution.webp"
+                srcset="./assets/images/harley-davidson-revolution-480.webp 480w, ./assets/images/harley-davidson-revolution.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="Harley-Davidson Revolution" width="720" height="432" loading="lazy" />
               <div class="card-body">
                 <h3>Harley-Davidson Revolution</h3>
                 <p class="price"><b>52 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="Harley-Davidson Revolution – კალათაში">კალათაში</a>
               </div>
             </article>
           </div>
@@ -281,14 +321,14 @@
               class="hover-grow"
               aria-label="Facebook"
             >
-              <img src="./assets/icons/facebook.png" alt="Facebook" />
+              <img src="./assets/icons/facebook.webp" alt="Facebook" width="36" height="36" loading="lazy" />
             </a>
             <a
               href="https://www.instagram.com"
               class="hover-grow"
               aria-label="Instagram"
             >
-              <img src="./assets/icons/instagram.png" alt="Instagram" />
+              <img src="./assets/icons/instagram.webp" alt="Instagram" width="36" height="36" loading="lazy" />
             </a>
           </div>
         </div>

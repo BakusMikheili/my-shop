@@ -3,11 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ლოკალური ქართული შრიფტი ადრევე იტვირთება -->
+    <link
+      rel="preload"
+      href="./assets/fonts/NotoSerifGeorgian-Variable.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
     <!-- შრიფტი Google Fonts-იდან -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700;800&display=swap"
       rel="stylesheet"
     />
     <!-- სტილები და ანიმაციები -->
@@ -15,8 +23,22 @@
     <link rel="stylesheet" href="./css/animation.css" />
     <link rel="icon" href="./assets/icons/favicone.png" />
     <title>მთავარი | BAKUS</title>
+    <!-- SEO და Open Graph -->
+    <meta name="description" content="BAKUS — მოტოციკლები და ეკიპირება თბილისში: სპორტი, სკუტერი, სტრიტი და ჩოპერი. ახალი მოდელები, გარანტია და კონსულტაცია." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ka_GE" />
+    <meta property="og:site_name" content="BAKUS" />
+    <meta property="og:title" content="მთავარი | BAKUS" />
+    <meta property="og:description" content="BAKUS — მოტოციკლები და ეკიპირება თბილისში: სპორტი, სკუტერი, სტრიტი და ჩოპერი. ახალი მოდელები, გარანტია და კონსულტაცია." />
+    <meta property="og:url" content="https://bakusmikheili.github.io/my-shop/index.html" />
+    <meta property="og:image" content="https://bakusmikheili.github.io/my-shop/assets/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BAKUS — მოტოციკლები და ეკიპირება" />
   </head>
   <body>
+    <a href="#main" class="skip">შინაარსზე გადასვლა</a>
+
     <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
     <header class="head">
       <div class="wrap">
@@ -31,32 +53,33 @@
         />
         <label for="menu-toggle" class="burger">☰</label>
 
-        <nav class="nav">
+        <nav class="nav" aria-label="მთავარი მენიუ">
           <a href="index.html" class="hover-color">მთავარი</a>
           <a href="catalog.html" class="hover-color">კატალოგი</a>
           <a href="gear.html" class="hover-color">ეკიპირება</a>
           <a href="profile.html" class="hover-color">პროფილი</a>
           <a href="cart.html" class="cart-link hover-grow">
-            <img src="./assets/icons/cart.png" alt="კალათა" />
+            <img src="./assets/icons/cart.webp" alt="კალათა" width="26" height="26" />
           </a>
         </nav>
       </div>
 
       <form class="search" action="catalog.html" method="get">
+        <label for="search-q" class="visually-hidden">ძიება</label>
         <input
           type="search"
+          id="search-q"
           name="q"
           placeholder="ძიება..."
-          aria-label="ძიება"
         />
         <button type="submit" aria-label="ძიება">
-          <img src="./assets/icons/search.png" alt="" />
+          <img src="./assets/icons/search.webp" alt="" width="22" height="22" />
         </button>
       </form>
     </header>
 
     <!-- გვერდის მთავარი შინაარსი -->
-    <main>
+    <main id="main">
       <!-- მთავარი ბანერი -->
       <section class="intro">
         <div class="wrap slide-up">
@@ -102,37 +125,40 @@
             <article class="card hover-lift fade-in">
               <span class="badge">-10%</span>
               <img
-                src="./assets/images/bmw-s-1000-rr.jpg"
-                alt="BMW S 1000 RR"
-              />
+                src="./assets/images/bmw-s-1000-rr.webp"
+                srcset="./assets/images/bmw-s-1000-rr-480.webp 480w, ./assets/images/bmw-s-1000-rr.webp 690w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="BMW S 1000 RR" width="690" height="444" loading="lazy" />
               <div class="card-body">
                 <h3>BMW S 1000 RR</h3>
                 <p class="price"><s>65 000 ₾</s> <b>58 500 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="BMW S 1000 RR – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <span class="badge">-8%</span>
               <img
-                src="./assets/images/bmw-r-1300-rs.jpg"
-                alt="BMW R 1300 RS"
-              />
+                src="./assets/images/bmw-r-1300-rs.webp"
+                srcset="./assets/images/bmw-r-1300-rs-480.webp 480w, ./assets/images/bmw-r-1300-rs.webp 679w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="BMW R 1300 RS" width="679" height="452" loading="lazy" />
               <div class="card-body">
                 <h3>BMW R 1300 RS</h3>
                 <p class="price"><s>70 000 ₾</s> <b>64 400 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="BMW R 1300 RS – კალათაში">კალათაში</a>
               </div>
             </article>
             <article class="card hover-lift fade-in">
               <span class="badge">-12%</span>
               <img
-                src="./assets/images/bmw-s-1000-xr.jpg"
-                alt="BMW S 1000 XR"
-              />
+                src="./assets/images/bmw-s-1000-xr.webp"
+                srcset="./assets/images/bmw-s-1000-xr-480.webp 480w, ./assets/images/bmw-s-1000-xr.webp 543w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
+                alt="BMW S 1000 XR" width="543" height="368" loading="lazy" />
               <div class="card-body">
                 <h3>BMW S 1000 XR</h3>
                 <p class="price"><s>68 000 ₾</s> <b>59 840 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright">კალათაში</a>
+                <a href="cart.html" class="btn hover-bright" aria-label="BMW S 1000 XR – კალათაში">კალათაში</a>
               </div>
             </article>
           </div>
@@ -198,14 +224,14 @@
               class="hover-grow"
               aria-label="Facebook"
             >
-              <img src="./assets/icons/facebook.png" alt="Facebook" />
+              <img src="./assets/icons/facebook.webp" alt="Facebook" width="36" height="36" loading="lazy" />
             </a>
             <a
               href="https://www.instagram.com"
               class="hover-grow"
               aria-label="Instagram"
             >
-              <img src="./assets/icons/instagram.png" alt="Instagram" />
+              <img src="./assets/icons/instagram.webp" alt="Instagram" width="36" height="36" loading="lazy" />
             </a>
           </div>
         </div>
