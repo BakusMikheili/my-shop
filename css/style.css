@@ -1,9 +1,10 @@
 /* ქართული ასოებისთვის; Google Fonts-ის Noto Serif-ს ქართული ასოები არ აქვს */
 @font-face {
   font-family: "Noto Serif Georgian";
-  src: url("../assets/fonts/NotoSerifGeorgian-Variable.ttf") format("truetype");
-  font-weight: 100 900;
-  font-stretch: 62.5% 100%;
+  src:
+    url("../assets/fonts/NotoSerifGeorgian-Variable.woff") format("woff"),
+    url("../assets/fonts/NotoSerifGeorgian-Variable.ttf") format("truetype");
+  font-weight: 400 800;
   font-display: swap;
 }
 

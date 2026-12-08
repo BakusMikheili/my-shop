@@ -3,11 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ლოკალური ქართული შრიფტი ადრევე იტვირთება -->
+    <link
+      rel="preload"
+      href="./assets/fonts/NotoSerifGeorgian-Variable.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
     <!-- შრიფტი Google Fonts-იდან -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700;800&display=swap"
       rel="stylesheet"
     />
     <!-- სტილები და ანიმაციები -->
@@ -119,6 +127,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/bmw-s-1000-rr.webp"
+                srcset="./assets/images/bmw-s-1000-rr-480.webp 480w, ./assets/images/bmw-s-1000-rr.webp 690w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="BMW S 1000 RR" width="690" height="444" />
               <div class="card-body">
                 <h3>BMW S 1000 RR</h3>
@@ -129,6 +139,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/bmw-r-1300-rs.webp"
+                srcset="./assets/images/bmw-r-1300-rs-480.webp 480w, ./assets/images/bmw-r-1300-rs.webp 679w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="BMW R 1300 RS" width="679" height="452" />
               <div class="card-body">
                 <h3>BMW R 1300 RS</h3>
@@ -137,7 +149,9 @@
               </div>
             </article>
             <article class="card hover-lift fade-in">
-              <img src="./assets/images/bmw-m-1000-r.webp" alt="BMW M 1000 R" width="720" height="405" />
+              <img src="./assets/images/bmw-m-1000-r.webp"
+                srcset="./assets/images/bmw-m-1000-r-480.webp 480w, ./assets/images/bmw-m-1000-r.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px" alt="BMW M 1000 R" width="720" height="405" />
               <div class="card-body">
                 <h3>BMW M 1000 R</h3>
                 <p class="price"><b>62 000 ₾</b></p>
@@ -147,6 +161,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/bmw-s-1000-xr.webp"
+                srcset="./assets/images/bmw-s-1000-xr-480.webp 480w, ./assets/images/bmw-s-1000-xr.webp 543w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="BMW S 1000 XR" width="543" height="368" />
               <div class="card-body">
                 <h3>BMW S 1000 XR</h3>
@@ -155,7 +171,9 @@
               </div>
             </article>
             <article class="card hover-lift fade-in">
-              <img src="./assets/images/yamaha-mt-07.webp" alt="Yamaha MT-07" width="720" height="584" loading="lazy" />
+              <img src="./assets/images/yamaha-mt-07.webp"
+                srcset="./assets/images/yamaha-mt-07-480.webp 480w, ./assets/images/yamaha-mt-07.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px" alt="Yamaha MT-07" width="720" height="584" loading="lazy" />
               <div class="card-body">
                 <h3>Yamaha MT-07</h3>
                 <p class="price"><b>18 000 ₾</b></p>
@@ -163,7 +181,9 @@
               </div>
             </article>
             <article class="card hover-lift fade-in">
-              <img src="./assets/images/yamaha-mt-03.webp" alt="Yamaha MT-03" width="720" height="584" loading="lazy" />
+              <img src="./assets/images/yamaha-mt-03.webp"
+                srcset="./assets/images/yamaha-mt-03-480.webp 480w, ./assets/images/yamaha-mt-03.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px" alt="Yamaha MT-03" width="720" height="584" loading="lazy" />
               <div class="card-body">
                 <h3>Yamaha MT-03</h3>
                 <p class="price"><b>14 000 ₾</b></p>
@@ -171,7 +191,9 @@
               </div>
             </article>
             <article class="card hover-lift fade-in">
-              <img src="./assets/images/yamaha-xmax.webp" alt="Yamaha XMAX" width="720" height="405" loading="lazy" />
+              <img src="./assets/images/yamaha-xmax.webp"
+                srcset="./assets/images/yamaha-xmax-480.webp 480w, ./assets/images/yamaha-xmax.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px" alt="Yamaha XMAX" width="720" height="405" loading="lazy" />
               <div class="card-body">
                 <h3>Yamaha XMAX</h3>
                 <p class="price"><b>17 000 ₾</b></p>
@@ -181,6 +203,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/honda-forza-350.webp"
+                srcset="./assets/images/honda-forza-350-480.webp 480w, ./assets/images/honda-forza-350.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="Honda Forza 350" width="720" height="540" loading="lazy" />
               <div class="card-body">
                 <h3>Honda Forza 350</h3>
@@ -191,6 +215,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/honda-forza-750.webp"
+                srcset="./assets/images/honda-forza-750-480.webp 480w, ./assets/images/honda-forza-750.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="Honda Forza 750" width="720" height="509" loading="lazy" />
               <div class="card-body">
                 <h3>Honda Forza 750</h3>
@@ -201,6 +227,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/honda-fury-chopper.webp"
+                srcset="./assets/images/honda-fury-chopper-480.webp 480w, ./assets/images/honda-fury-chopper.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="Honda Fury" width="720" height="356" loading="lazy" />
               <div class="card-body">
                 <h3>Honda Fury</h3>
@@ -211,6 +239,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/harley-sportster.webp"
+                srcset="./assets/images/harley-sportster-480.webp 480w, ./assets/images/harley-sportster.webp 678w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="Harley-Davidson Sportster" width="678" height="452" loading="lazy" />
               <div class="card-body">
                 <h3>Harley-Davidson Sportster</h3>
@@ -221,6 +251,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/harley-davidson-custom.webp"
+                srcset="./assets/images/harley-davidson-custom-480.webp 480w, ./assets/images/harley-davidson-custom.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="Harley-Davidson Custom" width="720" height="480" loading="lazy" />
               <div class="card-body">
                 <h3>Harley-Davidson Custom</h3>
@@ -231,6 +263,8 @@
             <article class="card hover-lift fade-in">
               <img
                 src="./assets/images/harley-davidson-revolution.webp"
+                srcset="./assets/images/harley-davidson-revolution-480.webp 480w, ./assets/images/harley-davidson-revolution.webp 720w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="Harley-Davidson Revolution" width="720" height="432" loading="lazy" />
               <div class="card-body">
                 <h3>Harley-Davidson Revolution</h3>

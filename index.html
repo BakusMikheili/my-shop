@@ -3,11 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ლოკალური ქართული შრიფტი ადრევე იტვირთება -->
+    <link
+      rel="preload"
+      href="./assets/fonts/NotoSerifGeorgian-Variable.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
     <!-- შრიფტი Google Fonts-იდან -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700;800&display=swap"
       rel="stylesheet"
     />
     <!-- სტილები და ანიმაციები -->
@@ -118,6 +126,8 @@
               <span class="badge">-10%</span>
               <img
                 src="./assets/images/bmw-s-1000-rr.webp"
+                srcset="./assets/images/bmw-s-1000-rr-480.webp 480w, ./assets/images/bmw-s-1000-rr.webp 690w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="BMW S 1000 RR" width="690" height="444" loading="lazy" />
               <div class="card-body">
                 <h3>BMW S 1000 RR</h3>
@@ -129,6 +139,8 @@
               <span class="badge">-8%</span>
               <img
                 src="./assets/images/bmw-r-1300-rs.webp"
+                srcset="./assets/images/bmw-r-1300-rs-480.webp 480w, ./assets/images/bmw-r-1300-rs.webp 679w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="BMW R 1300 RS" width="679" height="452" loading="lazy" />
               <div class="card-body">
                 <h3>BMW R 1300 RS</h3>
@@ -140,6 +152,8 @@
               <span class="badge">-12%</span>
               <img
                 src="./assets/images/bmw-s-1000-xr.webp"
+                srcset="./assets/images/bmw-s-1000-xr-480.webp 480w, ./assets/images/bmw-s-1000-xr.webp 543w"
+                sizes="(max-width: 600px) calc(100vw - 34px), 340px"
                 alt="BMW S 1000 XR" width="543" height="368" loading="lazy" />
               <div class="card-body">
                 <h3>BMW S 1000 XR</h3>
