@@ -24,12 +24,12 @@
     <link rel="icon" href="./assets/icons/favicone.png" />
     <title>ეკიპირება | BAKUS</title>
     <!-- SEO და Open Graph -->
-    <meta name="description" content="მოტოციკლისტის ეკიპირება BAKUS-ში: ჩაფხუტები, ქურთუკები, ხელთათმანები და ჩექმები. ახალი პროდუქცია მალე დაემატება." />
+    <meta name="description" content="მოტოციკლისტის ეკიპირება BAKUS-ში: ჩაფხუტები, ქურთუკები, ხელთათმანები და ჩექმები." />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="ka_GE" />
     <meta property="og:site_name" content="BAKUS" />
     <meta property="og:title" content="ეკიპირება | BAKUS" />
-    <meta property="og:description" content="მოტოციკლისტის ეკიპირება BAKUS-ში: ჩაფხუტები, ქურთუკები, ხელთათმანები და ჩექმები. ახალი პროდუქცია მალე დაემატება." />
+    <meta property="og:description" content="მოტოციკლისტის ეკიპირება BAKUS-ში: ჩაფხუტები, ქურთუკები, ხელთათმანები და ჩექმები." />
     <meta property="og:url" content="https://bakusmikheili.github.io/my-shop/gear.html" />
     <meta property="og:image" content="https://bakusmikheili.github.io/my-shop/assets/images/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -42,7 +42,7 @@
     <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
     <header class="head">
       <div class="wrap">
-        <a href="index.html" class="logo">BA<b>KUS</b></a>
+        <a href="./index.html" class="logo">BA<b>KUS</b></a>
 
         <!-- ბურგერ ღილაკი: ტელეფონზე მენიუს ხსნის (checkbox + :checked, JS-ის გარეშე) -->
         <input
@@ -54,17 +54,17 @@
         <label for="menu-toggle" class="burger">☰</label>
 
         <nav class="nav" aria-label="მთავარი მენიუ">
-          <a href="index.html" class="hover-color">მთავარი</a>
-          <a href="catalog.html" class="hover-color">კატალოგი</a>
-          <a href="gear.html" class="hover-color">ეკიპირება</a>
-          <a href="profile.html" class="hover-color">პროფილი</a>
-          <a href="cart.html" class="cart-link hover-grow">
+          <a href="./index.html" class="hover-color">მთავარი</a>
+          <a href="./catalog.html" class="hover-color">კატალოგი</a>
+          <a href="./gear.html" class="hover-color">ეკიპირება</a>
+          <a href="./profile.html" class="hover-color">პროფილი</a>
+          <a href="./cart.html" class="cart-link hover-grow">
             <img src="./assets/icons/cart.webp" alt="კალათა" width="26" height="26" />
           </a>
         </nav>
       </div>
 
-      <form class="search" action="catalog.html" method="get">
+      <form class="search" action="./catalog.html" method="get">
         <label for="search-q" class="visually-hidden">ძიება</label>
         <input
           type="search"
@@ -88,25 +88,206 @@
         </div>
       </section>
 
+      <!-- კატეგორიები (გადასვლა სექციაზე) -->
       <section class="block">
         <div class="wrap">
           <div class="grid">
-            <div class="title">
-              <h3>ჩაფხუტი</h3>
-              <p>მალე დაემატება</p>
-            </div>
-            <div class="title">
-              <h3>ქურთუკი</h3>
-              <p>მალე დაემატება</p>
-            </div>
-            <div class="title">
+            <a href="#helmets" class="title hover-lift">
+              <h3>ჩაფხუტები</h3>
+              <p>5 პროდუქტი →</p>
+            </a>
+            <a href="#jackets" class="title hover-lift">
+              <h3>ქურთუკები</h3>
+              <p>4 პროდუქტი →</p>
+            </a>
+            <a href="#gloves" class="title hover-lift">
               <h3>ხელთათმანები</h3>
-              <p>მალე დაემატება</p>
-            </div>
-            <div class="title">
+              <p>3 პროდუქტი →</p>
+            </a>
+            <a href="#boots" class="title hover-lift">
               <h3>ჩექმები</h3>
-              <p>მალე დაემატება</p>
-            </div>
+              <p>4 პროდუქტი →</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ჩაფხუტები -->
+      <section class="block" id="helmets">
+        <div class="wrap">
+          <h2 class="block-title">ჩაფხუტები</h2>
+          <div class="cards">
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/helmet-01.jpg" alt="ინტეგრალური ჩაფხუტი, მატი შავი" width="1000" height="1000" loading="lazy" />
+              <div class="card-body">
+                <h3>ინტეგრალური ჩაფხუტი, მატი შავი</h3>
+                <p class="card-note">ინტეგრალური</p>
+                <p class="price"><b>780 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="ინტეგრალური ჩაფხუტი, მატი შავი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/helmet-02.jpg" alt="Shark კარბონის ჩაფხუტი" width="447" height="447" loading="lazy" />
+              <div class="card-body">
+                <h3>Shark კარბონის ჩაფხუტი</h3>
+                <p class="card-note">ღია ტიპის, კარბონი</p>
+                <p class="price"><b>1 150 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="Shark კარბონის ჩაფხუტი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/helmet-03.jpg" alt="AGV სპორტული ჩაფხუტი" width="564" height="564" loading="lazy" />
+              <div class="card-body">
+                <h3>AGV სპორტული ჩაფხუტი</h3>
+                <p class="card-note">ინტეგრალური, სპორტული</p>
+                <p class="price"><b>1 380 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="AGV სპორტული ჩაფხუტი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/helmet-04.jpg" alt="ჩაფხუტი მწვანე აქცენტებით" width="447" height="447" loading="lazy" />
+              <div class="card-body">
+                <h3>ჩაფხუტი მწვანე აქცენტებით</h3>
+                <p class="card-note">ინტეგრალური, სპორტული</p>
+                <p class="price"><b>420 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="ჩაფხუტი მწვანე აქცენტებით – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/helmet-05.jpg" alt="კროსის ჩაფხუტი, ლურჯი" width="447" height="447" loading="lazy" />
+              <div class="card-body">
+                <h3>კროსის ჩაფხუტი, ლურჯი</h3>
+                <p class="card-note">ენდუროსა და კროსისთვის</p>
+                <p class="price"><b>350 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="კროსის ჩაფხუტი, ლურჯი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ქურთუკები -->
+      <section class="block" id="jackets">
+        <div class="wrap">
+          <h2 class="block-title">ქურთუკები</h2>
+          <div class="cards">
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/jacket-01.jpg" alt="Alpinestars ტყავის ქურთუკი" width="400" height="400" loading="lazy" />
+              <div class="card-body">
+                <h3>Alpinestars ტყავის ქურთუკი</h3>
+                <p class="card-note">სპორტული, ტყავი</p>
+                <p class="price"><b>1 250 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="Alpinestars ტყავის ქურთუკი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/jacket-02.jpg" alt="ტურისტული ქურთუკი, შავი" width="398" height="450" loading="lazy" />
+              <div class="card-body">
+                <h3>ტურისტული ქურთუკი, შავი</h3>
+                <p class="card-note">ტექსტილი, ტურინგი</p>
+                <p class="price"><b>890 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="ტურისტული ქურთუკი, შავი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/jacket-03.jpg" alt="სამ-სეზონიანი ქურთუკი, რუხი" width="225" height="225" loading="lazy" />
+              <div class="card-body">
+                <h3>სამ-სეზონიანი ქურთუკი, რუხი</h3>
+                <p class="card-note">ტექსტილი, ტურინგი</p>
+                <p class="price"><b>640 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="სამ-სეზონიანი ქურთუკი, რუხი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/jacket-04.jpg" alt="ენდუროს ქურთუკი, შავი" width="481" height="415" loading="lazy" />
+              <div class="card-body">
+                <h3>ენდუროს ქურთუკი, შავი</h3>
+                <p class="card-note">ტექსტილი, ენდურო</p>
+                <p class="price"><b>560 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="ენდუროს ქურთუკი, შავი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ხელთათმანები -->
+      <section class="block" id="gloves">
+        <div class="wrap">
+          <h2 class="block-title">ხელთათმანები</h2>
+          <div class="cards">
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/gloves-01.jpg" alt="სენსორული ხელთათმანები, შავი" width="368" height="350" loading="lazy" />
+              <div class="card-body">
+                <h3>სენსორული ხელთათმანები, შავი</h3>
+                <p class="card-note">დამცავი ჩანართებით</p>
+                <p class="price"><b>130 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="სენსორული ხელთათმანები, შავი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/gloves-02.jpg" alt="მსუბუქი ხელთათმანები, შავი" width="225" height="225" loading="lazy" />
+              <div class="card-body">
+                <h3>მსუბუქი ხელთათმანები, შავი</h3>
+                <p class="card-note">ქალაქისთვის</p>
+                <p class="price"><b>85 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="მსუბუქი ხელთათმანები, შავი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/gloves-03.jpg" alt="დამცავი ხელთათმანები, წითელი" width="387" height="516" loading="lazy" />
+              <div class="card-body">
+                <h3>დამცავი ხელთათმანები, წითელი</h3>
+                <p class="card-note">სპორტული, დამცავი ჩანართებით</p>
+                <p class="price"><b>110 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="დამცავი ხელთათმანები, წითელი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ჩექმები -->
+      <section class="block" id="boots">
+        <div class="wrap">
+          <h2 class="block-title">ჩექმები</h2>
+          <div class="cards">
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/shoes-01.jpg" alt="Sidi სპორტული ჩექმები" width="447" height="447" loading="lazy" />
+              <div class="card-body">
+                <h3>Sidi სპორტული ჩექმები</h3>
+                <p class="card-note">სპორტული, ტრასა</p>
+                <p class="price"><b>980 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="Sidi სპორტული ჩექმები – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/shoes-02.jpg" alt="Dainese სატურისტო ჩექმები" width="339" height="350" loading="lazy" />
+              <div class="card-body">
+                <h3>Dainese სატურისტო ჩექმები</h3>
+                <p class="card-note">ტურინგი და სპორტი</p>
+                <p class="price"><b>860 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="Dainese სატურისტო ჩექმები – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/shoes-03.jpg" alt="კროსის ჩექმები, შავ-თეთრი" width="447" height="447" loading="lazy" />
+              <div class="card-body">
+                <h3>კროსის ჩექმები, შავ-თეთრი</h3>
+                <p class="card-note">კროსი და ენდურო</p>
+                <p class="price"><b>520 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="კროსის ჩექმები, შავ-თეთრი – კალათაში">კალათაში</a>
+              </div>
+            </article>
+            <article class="card card-gear hover-lift fade-in">
+              <img src="./assets/images/gear/shoes-04.jpg" alt="Forma ენდუროს ჩექმები" width="457" height="437" loading="lazy" />
+              <div class="card-body">
+                <h3>Forma ენდუროს ჩექმები</h3>
+                <p class="card-note">ენდურო</p>
+                <p class="price"><b>740 ₾</b></p>
+                <a href="./cart.html" class="btn hover-bright" aria-label="Forma ენდუროს ჩექმები – კალათაში">კალათაში</a>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -126,11 +307,11 @@
         <div>
           <h4>ნავიგაცია</h4>
           <ul>
-            <li><a href="index.html" class="hover-color">მთავარი</a></li>
-            <li><a href="catalog.html" class="hover-color">კატალოგი</a></li>
-            <li><a href="gear.html" class="hover-color">ეკიპირება</a></li>
-            <li><a href="cart.html" class="hover-color">კალათა</a></li>
-            <li><a href="profile.html" class="hover-color">პროფილი</a></li>
+            <li><a href="./index.html" class="hover-color">მთავარი</a></li>
+            <li><a href="./catalog.html" class="hover-color">კატალოგი</a></li>
+            <li><a href="./gear.html" class="hover-color">ეკიპირება</a></li>
+            <li><a href="./cart.html" class="hover-color">კალათა</a></li>
+            <li><a href="./profile.html" class="hover-color">პროფილი</a></li>
           </ul>
         </div>
 

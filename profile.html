@@ -36,13 +36,13 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="BAKUS — მოტოციკლები და ეკიპირება" />
   </head>
-  <body>
+  <body class="footer-hidden">
     <a href="#main" class="skip">შინაარსზე გადასვლა</a>
 
     <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
     <header class="head">
       <div class="wrap">
-        <a href="index.html" class="logo">BA<b>KUS</b></a>
+        <a href="./index.html" class="logo">BA<b>KUS</b></a>
 
         <!-- ბურგერ ღილაკი: ტელეფონზე მენიუს ხსნის (checkbox + :checked, JS-ის გარეშე) -->
         <input
@@ -54,17 +54,17 @@
         <label for="menu-toggle" class="burger">☰</label>
 
         <nav class="nav" aria-label="მთავარი მენიუ">
-          <a href="index.html" class="hover-color">მთავარი</a>
-          <a href="catalog.html" class="hover-color">კატალოგი</a>
-          <a href="gear.html" class="hover-color">ეკიპირება</a>
-          <a href="profile.html" class="hover-color">პროფილი</a>
-          <a href="cart.html" class="cart-link hover-grow">
+          <a href="./index.html" class="hover-color">მთავარი</a>
+          <a href="./catalog.html" class="hover-color">კატალოგი</a>
+          <a href="./gear.html" class="hover-color">ეკიპირება</a>
+          <a href="./profile.html" class="hover-color">პროფილი</a>
+          <a href="./cart.html" class="cart-link hover-grow">
             <img src="./assets/icons/cart.webp" alt="კალათა" width="26" height="26" />
           </a>
         </nav>
       </div>
 
-      <form class="search" action="catalog.html" method="get">
+      <form class="search" action="./catalog.html" method="get">
         <label for="search-q" class="visually-hidden">ძიება</label>
         <input
           type="search"
@@ -83,7 +83,7 @@
       <!-- გვერდის სათაური -->
       <section class="block">
         <div class="wrap">
-          <h1 class="page-title">პროფილი</h1>
+          <h1 class="page-title profile-title">პროფილი</h1>
         </div>
       </section>
 
@@ -93,10 +93,10 @@
             <div class="card-body">
               <p>სახელი: —</p>
               <p>ელ.ფოსტა: —</p>
-              <p class="form-note">
-                <a href="login.html">შესვლა</a> /
-                <a href="register.html">რეგისტრაცია</a>
-              </p>
+              <div class="profile-actions">
+                <a href="./login.html" class="btn hover-bright">შესვლა</a>
+                <a href="./register.html" class="btn btn-outline">რეგისტრაცია</a>
+              </div>
             </div>
           </div>
         </div>
@@ -117,11 +117,11 @@
         <div>
           <h4>ნავიგაცია</h4>
           <ul>
-            <li><a href="index.html" class="hover-color">მთავარი</a></li>
-            <li><a href="catalog.html" class="hover-color">კატალოგი</a></li>
-            <li><a href="gear.html" class="hover-color">ეკიპირება</a></li>
-            <li><a href="cart.html" class="hover-color">კალათა</a></li>
-            <li><a href="profile.html" class="hover-color">პროფილი</a></li>
+            <li><a href="./index.html" class="hover-color">მთავარი</a></li>
+            <li><a href="./catalog.html" class="hover-color">კატალოგი</a></li>
+            <li><a href="./gear.html" class="hover-color">ეკიპირება</a></li>
+            <li><a href="./cart.html" class="hover-color">კალათა</a></li>
+            <li><a href="./profile.html" class="hover-color">პროფილი</a></li>
           </ul>
         </div>
 

@@ -42,7 +42,7 @@
     <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
     <header class="head">
       <div class="wrap">
-        <a href="index.html" class="logo">BA<b>KUS</b></a>
+        <a href="./index.html" class="logo">BA<b>KUS</b></a>
 
         <!-- ბურგერ ღილაკი: ტელეფონზე მენიუს ხსნის (checkbox + :checked, JS-ის გარეშე) -->
         <input
@@ -54,17 +54,17 @@
         <label for="menu-toggle" class="burger">☰</label>
 
         <nav class="nav" aria-label="მთავარი მენიუ">
-          <a href="index.html" class="hover-color">მთავარი</a>
-          <a href="catalog.html" class="hover-color">კატალოგი</a>
-          <a href="gear.html" class="hover-color">ეკიპირება</a>
-          <a href="profile.html" class="hover-color">პროფილი</a>
-          <a href="cart.html" class="cart-link hover-grow">
+          <a href="./index.html" class="hover-color">მთავარი</a>
+          <a href="./catalog.html" class="hover-color">კატალოგი</a>
+          <a href="./gear.html" class="hover-color">ეკიპირება</a>
+          <a href="./profile.html" class="hover-color">პროფილი</a>
+          <a href="./cart.html" class="cart-link hover-grow">
             <img src="./assets/icons/cart.webp" alt="კალათა" width="26" height="26" />
           </a>
         </nav>
       </div>
 
-      <form class="search" action="catalog.html" method="get">
+      <form class="search" action="./catalog.html" method="get">
         <label for="search-q" class="visually-hidden">ძიება</label>
         <input
           type="search"
@@ -90,7 +90,7 @@
       <section class="block">
         <div class="wrap">
           <!-- ფილტრი (ჯერ მხოლოდ ვიზუალი) -->
-          <form class="filter" action="catalog.html" method="get">
+          <form class="filter" action="./catalog.html" method="get">
             <label>
               ბრენდი
               <select name="brand">
@@ -133,7 +133,10 @@
               <div class="card-body">
                 <h3>BMW S 1000 RR</h3>
                 <p class="price"><b>58 500 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="BMW S 1000 RR – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="BMW S 1000 RR – კალათაში">კალათაში</a>
+                  <a href="./bmw-s-1000-rr.html" class="btn btn-outline hover-bright" aria-label="BMW S 1000 RR – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -145,7 +148,10 @@
               <div class="card-body">
                 <h3>BMW R 1300 RS</h3>
                 <p class="price"><b>64 400 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="BMW R 1300 RS – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="BMW R 1300 RS – კალათაში">კალათაში</a>
+                  <a href="./bmw-r-1300-rs.html" class="btn btn-outline hover-bright" aria-label="BMW R 1300 RS – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -155,7 +161,10 @@
               <div class="card-body">
                 <h3>BMW M 1000 R</h3>
                 <p class="price"><b>62 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="BMW M 1000 R – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="BMW M 1000 R – კალათაში">კალათაში</a>
+                  <a href="./bmw-m-1000-r.html" class="btn btn-outline hover-bright" aria-label="BMW M 1000 R – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -167,7 +176,10 @@
               <div class="card-body">
                 <h3>BMW S 1000 XR</h3>
                 <p class="price"><b>59 840 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="BMW S 1000 XR – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="BMW S 1000 XR – კალათაში">კალათაში</a>
+                  <a href="./bmw-s-1000-xr.html" class="btn btn-outline hover-bright" aria-label="BMW S 1000 XR – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -177,7 +189,10 @@
               <div class="card-body">
                 <h3>Yamaha MT-07</h3>
                 <p class="price"><b>18 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Yamaha MT-07 – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Yamaha MT-07 – კალათაში">კალათაში</a>
+                  <a href="./yamaha-mt-07.html" class="btn btn-outline hover-bright" aria-label="Yamaha MT-07 – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -187,7 +202,10 @@
               <div class="card-body">
                 <h3>Yamaha MT-03</h3>
                 <p class="price"><b>14 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Yamaha MT-03 – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Yamaha MT-03 – კალათაში">კალათაში</a>
+                  <a href="./yamaha-mt-03.html" class="btn btn-outline hover-bright" aria-label="Yamaha MT-03 – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -197,7 +215,10 @@
               <div class="card-body">
                 <h3>Yamaha XMAX</h3>
                 <p class="price"><b>17 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Yamaha XMAX – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Yamaha XMAX – კალათაში">კალათაში</a>
+                  <a href="./yamaha-xmax.html" class="btn btn-outline hover-bright" aria-label="Yamaha XMAX – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -209,7 +230,10 @@
               <div class="card-body">
                 <h3>Honda Forza 350</h3>
                 <p class="price"><b>16 500 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Honda Forza 350 – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Honda Forza 350 – კალათაში">კალათაში</a>
+                  <a href="./honda-forza-350.html" class="btn btn-outline hover-bright" aria-label="Honda Forza 350 – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -221,7 +245,10 @@
               <div class="card-body">
                 <h3>Honda Forza 750</h3>
                 <p class="price"><b>24 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Honda Forza 750 – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Honda Forza 750 – კალათაში">კალათაში</a>
+                  <a href="./honda-forza-750.html" class="btn btn-outline hover-bright" aria-label="Honda Forza 750 – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -233,7 +260,10 @@
               <div class="card-body">
                 <h3>Honda Fury</h3>
                 <p class="price"><b>21 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Honda Fury – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Honda Fury – კალათაში">კალათაში</a>
+                  <a href="./honda-fury-chopper.html" class="btn btn-outline hover-bright" aria-label="Honda Fury – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -245,7 +275,10 @@
               <div class="card-body">
                 <h3>Harley-Davidson Sportster</h3>
                 <p class="price"><b>38 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Harley-Davidson Sportster – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Harley-Davidson Sportster – კალათაში">კალათაში</a>
+                  <a href="./harley-sportster.html" class="btn btn-outline hover-bright" aria-label="Harley-Davidson Sportster – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -257,7 +290,10 @@
               <div class="card-body">
                 <h3>Harley-Davidson Custom</h3>
                 <p class="price"><b>45 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Harley-Davidson Custom – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Harley-Davidson Custom – კალათაში">კალათაში</a>
+                  <a href="./harley-davidson-custom.html" class="btn btn-outline hover-bright" aria-label="Harley-Davidson Custom – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
             <article class="card hover-lift fade-in">
@@ -269,7 +305,10 @@
               <div class="card-body">
                 <h3>Harley-Davidson Revolution</h3>
                 <p class="price"><b>52 000 ₾</b></p>
-                <a href="cart.html" class="btn hover-bright" aria-label="Harley-Davidson Revolution – კალათაში">კალათაში</a>
+                <div class="card-actions">
+                  <a href="./cart.html" class="btn hover-bright" aria-label="Harley-Davidson Revolution – კალათაში">კალათაში</a>
+                  <a href="./harley-davidson-revolution.html" class="btn btn-outline hover-bright" aria-label="Harley-Davidson Revolution – დამატებითი ინფორმაცია">დამატებითი ინფორმაცია</a>
+                </div>
               </div>
             </article>
           </div>
@@ -291,11 +330,11 @@
         <div>
           <h4>ნავიგაცია</h4>
           <ul>
-            <li><a href="index.html" class="hover-color">მთავარი</a></li>
-            <li><a href="catalog.html" class="hover-color">კატალოგი</a></li>
-            <li><a href="gear.html" class="hover-color">ეკიპირება</a></li>
-            <li><a href="cart.html" class="hover-color">კალათა</a></li>
-            <li><a href="profile.html" class="hover-color">პროფილი</a></li>
+            <li><a href="./index.html" class="hover-color">მთავარი</a></li>
+            <li><a href="./catalog.html" class="hover-color">კატალოგი</a></li>
+            <li><a href="./gear.html" class="hover-color">ეკიპირება</a></li>
+            <li><a href="./cart.html" class="hover-color">კალათა</a></li>
+            <li><a href="./profile.html" class="hover-color">პროფილი</a></li>
           </ul>
         </div>
 

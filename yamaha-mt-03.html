@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- ლოკალური ქართული შრიფტი ადრევე იტვირთება -->
+    <link
+      rel="preload"
+      href="./assets/fonts/NotoSerifGeorgian-Variable.woff"
+      as="font"
+      type="font/woff"
+      crossorigin
+    />
+    <!-- შრიფტი Google Fonts-იდან -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- სტილები და ანიმაციები -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/animation.css" />
+    <link rel="icon" href="./assets/icons/favicone.png" />
+    <title>Yamaha MT-03 | BAKUS</title>
+    <!-- SEO და Open Graph -->
+    <meta name="description" content="Yamaha MT-03 — კომპაქტური ნეიკედი ყოველდღიური გამოყენებისთვის. დაბალი წონა და მარტივი მართვა მას დამწყებისთვის იდეალურ არჩევანად აქცევს." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ka_GE" />
+    <meta property="og:site_name" content="BAKUS" />
+    <meta property="og:title" content="Yamaha MT-03 | BAKUS" />
+    <meta property="og:description" content="Yamaha MT-03 — კომპაქტური ნეიკედი ყოველდღიური გამოყენებისთვის. დაბალი წონა და მარტივი მართვა მას დამწყებისთვის იდეალურ არჩევანად აქცევს." />
+    <meta property="og:url" content="https://bakusmikheili.github.io/my-shop/yamaha-mt-03.html" />
+    <meta property="og:image" content="https://bakusmikheili.github.io/my-shop/assets/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BAKUS — მოტოციკლები და ეკიპირება" />
+  </head>
+  <body>
+    <a href="#main" class="skip">შინაარსზე გადასვლა</a>
+
+    <!-- სათაური: ლოგო, მენიუ, კალათა და ძიება -->
+    <header class="head">
+      <div class="wrap">
+        <a href="./index.html" class="logo">BA<b>KUS</b></a>
+
+        <!-- ბურგერ ღილაკი: ტელეფონზე მენიუს ხსნის (checkbox + :checked, JS-ის გარეშე) -->
+        <input
+          type="checkbox"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-label="მენიუს გახსნა"
+        />
+        <label for="menu-toggle" class="burger">☰</label>
+
+        <nav class="nav" aria-label="მთავარი მენიუ">
+          <a href="./index.html" class="hover-color">მთავარი</a>
+          <a href="./catalog.html" class="hover-color">კატალოგი</a>
+          <a href="./gear.html" class="hover-color">ეკიპირება</a>
+          <a href="./profile.html" class="hover-color">პროფილი</a>
+          <a href="./cart.html" class="cart-link hover-grow">
+            <img src="./assets/icons/cart.webp" alt="კალათა" width="26" height="26" />
+          </a>
+        </nav>
+      </div>
+
+      <form class="search" action="./catalog.html" method="get">
+        <label for="search-q" class="visually-hidden">ძიება</label>
+        <input
+          type="search"
+          id="search-q"
+          name="q"
+          placeholder="ძიება..."
+        />
+        <button type="submit" aria-label="ძიება">
+          <img src="./assets/icons/search.webp" alt="" width="22" height="22" />
+        </button>
+      </form>
+    </header>
+
+    <!-- გვერდის მთავარი შინაარსი -->
+    <main id="main">
+      <section class="block">
+        <div class="wrap">
+          <!-- ბილიკი: სად ვიმყოფებით -->
+          <nav class="crumbs" aria-label="ბილიკი">
+            <a href="./catalog.html" class="hover-color">კატალოგი</a> <span aria-hidden="true">/</span> <span>Yamaha MT-03</span>
+          </nav>
+          <h1 class="page-title">Yamaha MT-03</h1>
+          <p class="lead">Yamaha · სტრიტი</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap detail">
+          <!-- ფოტო და ფასი -->
+          <div class="detail-main">
+            <img
+              class="detail-photo"
+              src="./assets/images/yamaha-mt-03.webp"
+              srcset="./assets/images/yamaha-mt-03-480.webp 480w, ./assets/images/yamaha-mt-03.webp 720w"
+              sizes="(max-width: 600px) calc(100vw - 32px), 540px"
+              alt="Yamaha MT-03" width="720" height="584" />
+            <p class="price detail-price"><b>14 000 ₾</b></p>
+            <div class="card-actions">
+              <a href="./cart.html" class="btn hover-bright" aria-label="Yamaha MT-03 – კალათაში">კალათაში</a>
+              <a href="./catalog.html" class="btn btn-outline hover-bright">← კატალოგში დაბრუნება</a>
+            </div>
+          </div>
+
+          <!-- აღწერა და მახასიათებლები -->
+          <div class="detail-info">
+            <h2 class="block-title">აღწერა</h2>
+            <p class="detail-text">კომპაქტური ნეიკედი ყოველდღიური გამოყენებისთვის. დაბალი წონა და მარტივი მართვა მას დამწყებისთვის იდეალურ არჩევანად აქცევს.</p>
+            <ul class="detail-list">
+                <li>მარტივი მართვა და დაბალი წონა</li>
+                <li>ეკონომიური ძრავა</li>
+                <li>სპორტული და თანამედროვე დიზაინი</li>
+            </ul>
+
+            <h2 class="block-title">მახასიათებლები</h2>
+            <div class="table-wrap">
+              <table class="table specs">
+                <tbody>
+                  <tr>
+                    <th scope="row">ბრენდი</th>
+                    <td>Yamaha</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">ტიპი</th>
+                    <td>სტრიტი</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">ძრავა</th>
+                    <td>321 სმ³, რიგითი 2-ცილინდრიანი</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">სიმძლავრე</th>
+                    <td>≈ 42 ც.ძ. (31 კვტ)</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">ბრუნვის მომენტი</th>
+                    <td>≈ 30 ნმ</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">გადაცემათა კოლოფი</th>
+                    <td>6-სიჩქარიანი</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">წონა</th>
+                    <td>≈ 168 კგ</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">დასაჯდომის სიმაღლე</th>
+                    <td>≈ 780 მმ</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">საწვავის ავზი</th>
+                    <td>≈ 14 ლ</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="form-note">მონაცემები საორიენტაციოა და კონკრეტული წლისა და კომპლექტაციის მიხედვით შეიძლება განსხვავდებოდეს. დეტალებისთვის დაგვიკავშირდით.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="info">
+      <div class="wrap info-cols">
+        <div>
+          <h4>BAKUS</h4>
+          <p>
+            მოტოციკლები და ეკიპირება ერთ სივრცეში. ახალი მოდელები, გარანტია და
+            კონსულტაცია თბილისში.
+          </p>
+        </div>
+
+        <div>
+          <h4>ნავიგაცია</h4>
+          <ul>
+            <li><a href="./index.html" class="hover-color">მთავარი</a></li>
+            <li><a href="./catalog.html" class="hover-color">კატალოგი</a></li>
+            <li><a href="./gear.html" class="hover-color">ეკიპირება</a></li>
+            <li><a href="./cart.html" class="hover-color">კალათა</a></li>
+            <li><a href="./profile.html" class="hover-color">პროფილი</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>კონტაქტი</h4>
+          <address>
+            <a href="tel:+995595644616" class="hover-color"
+              >ტელ: +995 595 64 46 16</a
+            >
+            <a href="mailto:bakus@mail.com" class="hover-color"
+              >ელ.ფოსტა: bakus@mail.com</a
+            >
+            <span>მისამართი: თბილისი, საქართველო</span>
+            <span>სამუშაო საათები: ორშ–შაბ, 10:00–19:00</span>
+          </address>
+        </div>
+
+        <div>
+          <h4>სოციალური ქსელები</h4>
+          <div class="socials">
+            <a
+              href="https://www.facebook.com"
+              class="hover-grow"
+              aria-label="Facebook"
+            >
+              <img src="./assets/icons/facebook.webp" alt="Facebook" width="36" height="36" loading="lazy" />
+            </a>
+            <a
+              href="https://www.instagram.com"
+              class="hover-grow"
+              aria-label="Instagram"
+            >
+              <img src="./assets/icons/instagram.webp" alt="Instagram" width="36" height="36" loading="lazy" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">© 2026 BAKUS. ყველა უფლება დაცულია.</p>
+    </footer>
+  </body>
+</html>
